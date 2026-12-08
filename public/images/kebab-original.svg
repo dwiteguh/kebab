@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6ebdc"/>
+      <stop offset="100%" stop-color="#e8d3b9"/>
+    </linearGradient>
+    <linearGradient id="tortilla" x1="150" y1="150" x2="450" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d29b"/>
+      <stop offset="60%" stop-color="#d89d58"/>
+      <stop offset="100%" stop-color="#b47131"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="340" rx="185" ry="26" fill="#563b2b" opacity="0.1"/>
+  <g filter="url(#drop)" transform="rotate(-12 300 225)">
+    <rect x="125" y="160" width="350" height="130" rx="65" fill="url(#tortilla)"/>
+    <path d="M185 168 L215 282 M245 165 L275 285 M305 165 L335 285 M365 168 L395 282" stroke="#7d4217" stroke-width="7" stroke-linecap="round" opacity="0.28"/>
+    <!-- Lettuce -->
+    <path d="M128 192 C100 185, 98 215, 122 222 C98 232, 102 268, 134 260 Z" fill="#59a245"/>
+    <path d="M142 180 C116 175, 114 205, 138 212 C116 225, 120 255, 148 248 Z" fill="#74be59"/>
+    <!-- Beef -->
+    <ellipse cx="152" cy="208" rx="22" ry="15" fill="#7b3c1e"/>
+    <ellipse cx="158" cy="236" rx="24" ry="16" fill="#5b2812"/>
+    <ellipse cx="170" cy="222" rx="18" ry="14" fill="#8e4a29"/>
+    <!-- Tomato & Onion -->
+    <circle cx="145" cy="224" r="11" fill="#e24b36"/>
+    <circle cx="164" cy="245" r="8" fill="#f5d5e0" stroke="#c97293" stroke-width="2"/>
+    <!-- Special Sauce -->
+    <path d="M142 198 Q168 214 146 232 Q170 246 150 262" stroke="#fff3db" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M150 205 Q172 220 152 240" stroke="#e56333" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Paper sleeve -->
+    <path d="M315 160 H410 C446 160 475 189 475 225 C475 261 446 290 410 290 H315 Z" fill="#fffaf2" stroke="#dfc9b0" stroke-width="3"/>
+    <circle cx="385" cy="225" r="24" fill="#c77b42" opacity="0.16"/>
+    <text x="385" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="18" fill="#563b2b">KK</text>
+  </g>
+</svg>

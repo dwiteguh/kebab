@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#f8efe2"/>
+      <stop offset="100%" stop-color="#e9d6be"/>
+    </radialGradient>
+    <linearGradient id="wrap" x1="120" y1="120" x2="480" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2cf97"/>
+      <stop offset="55%" stop-color="#dca661"/>
+      <stop offset="100%" stop-color="#b97736"/>
+    </linearGradient>
+    <linearGradient id="meat" x1="200" y1="150" x2="360" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b4726"/>
+      <stop offset="100%" stop-color="#562814"/>
+    </linearGradient>
+    <linearGradient id="sauce" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffeed4"/>
+      <stop offset="100%" stop-color="#f3c68a"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#563b2b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" rx="28" fill="url(#bg)"/>
+  <circle cx="300" cy="230" r="165" fill="#fffaf3" opacity="0.75"/>
+  <circle cx="300" cy="230" r="142" fill="#f5e7d5" stroke="#e4cbb0" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <!-- Back wrap -->
+    <g transform="rotate(-14 310 225)">
+      <rect x="130" y="165" width="320" height="122" rx="61" fill="url(#wrap)"/>
+      <path d="M180 175 L205 275 M240 170 L265 280 M300 170 L325 280 M360 175 L385 275" stroke="#8a4d1e" stroke-width="6" stroke-linecap="round" opacity="0.28"/>
+      <!-- Fresh lettuce peeking -->
+      <path d="M128 196 C108 188, 104 220, 125 225 C106 238, 114 266, 138 258 Z" fill="#5da449"/>
+      <path d="M140 185 C120 176, 116 206, 136 212 C118 228, 124 252, 148 246 Z" fill="#77bf5d"/>
+      <!-- Beef slices -->
+      <ellipse cx="152" cy="212" rx="22" ry="15" fill="url(#meat)"/>
+      <ellipse cx="158" cy="236" rx="24" ry="14" fill="#6f351a"/>
+      <!-- Tomato & sauce -->
+      <circle cx="144" cy="222" r="11" fill="#e04f39"/>
+      <path d="M144 202 Q162 215 148 232 Q165 245 148 256" stroke="url(#sauce)" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <!-- Foil / parchment sleeve -->
+      <path d="M310 165 H395 C428 165 450 192 450 226 C450 260 428 287 395 287 H310 Z" fill="#fffdf9" stroke="#e2d0ba" stroke-width="2"/>
+      <path d="M335 190 H415 M335 215 H425 M335 240 H415" stroke="#c77b42" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+    </g>
+    <!-- Front angled half -->
+    <g transform="translate(30, 52) rotate(12 290 250)">
+      <rect x="170" y="210" width="235" height="92" rx="46" fill="url(#wrap)"/>
+      <path d="M210 218 L228 294 M260 215 L278 297 M310 218 L328 294" stroke="#8a4d1e" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+      <ellipse cx="182" cy="256" rx="20" ry="38" fill="#5e2a13"/>
+      <path d="M172 232 C156 240, 158 265, 175 276" stroke="#77bf5d" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <circle cx="178" cy="248" r="9" fill="#e2523b"/>
+      <path d="M180 232 Q196 250 179 274" stroke="#ffecd2" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <!-- Garnish dots -->
+  <circle cx="135" cy="115" r="5" fill="#c77b42" opacity="0.35"/>
+  <circle cx="475" cy="130" r="7" fill="#5da449" opacity="0.25"/>
+  <circle cx="465" cy="345" r="5" fill="#e04f39" opacity="0.28"/>
+</svg>

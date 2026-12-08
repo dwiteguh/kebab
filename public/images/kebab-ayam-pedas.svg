@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f9ebd9"/>
+      <stop offset="100%" stop-color="#ecc7a2"/>
+    </linearGradient>
+    <linearGradient id="tortilla" x1="140" y1="150" x2="460" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5d59c"/>
+      <stop offset="60%" stop-color="#dc9c50"/>
+      <stop offset="100%" stop-color="#b96c29"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="342" rx="185" ry="26" fill="#563b2b" opacity="0.1"/>
+  <g filter="url(#drop)" transform="rotate(-10 300 225)">
+    <rect x="130" y="162" width="340" height="126" rx="63" fill="url(#tortilla)"/>
+    <path d="M190 170 L218 280 M250 166 L278 284 M310 166 L338 284 M370 170 L398 280" stroke="#7d4217" stroke-width="7" stroke-linecap="round" opacity="0.28"/>
+    <path d="M132 192 C106 184, 102 216, 128 224 C104 236, 108 268, 140 258 Z" fill="#5da846"/>
+    <!-- Grilled spiced chicken pieces -->
+    <rect x="138" y="192" width="36" height="20" rx="10" fill="#d97b38"/>
+    <rect x="142" y="216" width="40" height="21" rx="10" fill="#c76026"/>
+    <rect x="136" y="240" width="36" height="19" rx="9" fill="#e08944"/>
+    <!-- Spicy chili rings & sauce -->
+    <circle cx="144" cy="212" r="7" fill="#d92b21"/>
+    <circle cx="164" cy="242" r="6" fill="#d92b21"/>
+    <path d="M142 196 Q168 214 146 232 Q168 248 150 264" stroke="#e53924" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M150 202 Q172 220 152 242" stroke="#fff3db" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Paper sleeve -->
+    <path d="M315 162 H407 C442 162 470 190 470 225 C470 260 442 288 407 288 H315 Z" fill="#fffaf2" stroke="#dfc9b0" stroke-width="3"/>
+    <circle cx="390" cy="225" r="22" fill="#e53924" opacity="0.14"/>
+    <text x="390" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#b82516">PEDAS</text>
+  </g>
+</svg>

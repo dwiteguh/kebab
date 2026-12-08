@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7efe2"/>
+      <stop offset="100%" stop-color="#e5d0b5"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#df9a57"/>
+      <stop offset="60%" stop-color="#c37435"/>
+      <stop offset="100%" stop-color="#9e5322"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="368" rx="115" ry="20" fill="#563b2b" opacity="0.12"/>
+  <g filter="url(#drop)">
+    <!-- Straw -->
+    <path d="M332 68 L314 140 L300 280" stroke="#563b2b" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M332 68 L355 56" stroke="#c77b42" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <!-- Glass body -->
+    <path d="M214 128 H386 L362 350 C360 362 350 370 338 370 H262 C250 370 240 362 238 350 Z" fill="#ffffff" fill-opacity="0.65" stroke="#ffffff" stroke-width="5"/>
+    <!-- Teh tarik liquid -->
+    <path d="M223 166 H377 L356 346 C355 354 348 360 338 360 H262 C252 360 245 354 244 346 Z" fill="url(#tea)"/>
+    <!-- Creamy foam top -->
+    <path d="M220 144 C240 132, 270 132, 300 138 C330 132, 360 134, 380 144 L377 172 C350 180, 325 170, 300 174 C272 178, 245 168, 223 172 Z" fill="#fff4e4"/>
+    <!-- Ice cubes -->
+    <rect x="245" y="185" width="38" height="38" rx="8" transform="rotate(-12 264 204)" fill="#ffffff" fill-opacity="0.45" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="302" y="176" width="40" height="40" rx="8" transform="rotate(15 322 196)" fill="#ffffff" fill-opacity="0.42" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="275" y="232" width="36" height="36" rx="8" transform="rotate(8 293 250)" fill="#ffffff" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- Glass highlight -->
+    <path d="M236 146 L254 338" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    <!-- Foam bubbles -->
+    <circle cx="268" cy="152" r="4" fill="#e6cbb0"/>
+    <circle cx="315" cy="148" r="5" fill="#e6cbb0"/>
+    <circle cx="342" cy="156" r="3" fill="#e6cbb0"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7ebd8"/>
+      <stop offset="100%" stop-color="#e5cca8"/>
+    </linearGradient>
+    <linearGradient id="tortilla" x1="100" y1="130" x2="500" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5d49c"/>
+      <stop offset="55%" stop-color="#d7964d"/>
+      <stop offset="100%" stop-color="#ad6828"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="355" rx="215" ry="28" fill="#563b2b" opacity="0.12"/>
+  <g filter="url(#drop)" transform="rotate(-8 300 225)">
+    <!-- Extra large jumbo wrap -->
+    <rect x="95" y="140" width="415" height="162" rx="81" fill="url(#tortilla)"/>
+    <path d="M175 148 L212 294 M245 144 L282 298 M315 144 L352 298 M385 148 L422 294" stroke="#7d4217" stroke-width="8" stroke-linecap="round" opacity="0.3"/>
+    <!-- Overflowing fresh greens -->
+    <path d="M100 175 C70 165, 68 205, 96 214 C68 228, 74 268, 110 260 Z" fill="#4f993d"/>
+    <path d="M118 160 C86 155, 84 195, 112 204 C86 218, 92 256, 126 248 Z" fill="#6ec054"/>
+    <path d="M126 240 C102 248, 108 282, 138 274 Z" fill="#86d16a"/>
+    <!-- Double beef portion -->
+    <ellipse cx="136" cy="190" rx="26" ry="18" fill="#7b3c1e"/>
+    <ellipse cx="144" cy="222" rx="28" ry="19" fill="#57240f"/>
+    <ellipse cx="140" cy="252" rx="25" ry="17" fill="#6f3217"/>
+    <ellipse cx="164" cy="208" rx="24" ry="18" fill="#8f4a29"/>
+    <ellipse cx="166" cy="238" rx="22" ry="16" fill="#632911"/>
+    <!-- Tomatoes & cucumbers -->
+    <circle cx="128" cy="210" r="12" fill="#e54834"/>
+    <circle cx="152" cy="258" r="11" fill="#e54834"/>
+    <circle cx="155" cy="188" r="10" fill="#a2d977" stroke="#539738" stroke-width="3"/>
+    <!-- Sauce ribbons -->
+    <path d="M124 180 Q158 200 128 222 Q162 242 132 268" stroke="#fff4de" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M138 186 Q168 208 142 232 Q170 250 148 268" stroke="#e4572e" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <!-- Jumbo badge sleeve -->
+    <path d="M335 140 H430 C474 140 510 176 510 221 C510 266 474 302 430 302 H335 Z" fill="#563b2b"/>
+    <text x="422" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="22" fill="#faf6ef">JUMBO</text>
+    <text x="422" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#f3c68a">2X DAGING</text>
+  </g>
+</svg>

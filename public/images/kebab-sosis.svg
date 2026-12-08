@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7ecdd"/>
+      <stop offset="100%" stop-color="#e7cfb2"/>
+    </linearGradient>
+    <linearGradient id="tortilla" x1="140" y1="150" x2="460" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d29b"/>
+      <stop offset="60%" stop-color="#d89d58"/>
+      <stop offset="100%" stop-color="#b47131"/>
+    </linearGradient>
+    <linearGradient id="sausage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d45538"/>
+      <stop offset="100%" stop-color="#9e331c"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="342" rx="185" ry="26" fill="#563b2b" opacity="0.1"/>
+  <g filter="url(#drop)" transform="rotate(-11 300 225)">
+    <rect x="130" y="162" width="340" height="126" rx="63" fill="url(#tortilla)"/>
+    <path d="M190 170 L218 280 M250 166 L278 284 M310 166 L338 284 M370 170 L398 280" stroke="#7d4217" stroke-width="7" stroke-linecap="round" opacity="0.26"/>
+    <!-- Lettuce -->
+    <path d="M132 192 C106 184, 102 216, 128 224 C104 236, 108 268, 140 258 Z" fill="#63b14d"/>
+    <!-- Grilled Sausages -->
+    <g transform="rotate(-20 155 206)">
+      <rect x="132" y="192" width="46" height="24" rx="12" fill="url(#sausage)"/>
+      <path d="M144 194 L152 214 M158 194 L166 214" stroke="#5b1b0e" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(14 162 238)">
+      <rect x="136" y="226" width="52" height="25" rx="12.5" fill="url(#sausage)"/>
+      <path d="M150 228 L158 248 M164 228 L172 248" stroke="#5b1b0e" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Tomato & Sauce -->
+    <circle cx="145" cy="222" r="10" fill="#e84b36"/>
+    <path d="M142 196 Q168 212 146 232 Q168 248 148 262" stroke="#ffe5a3" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M150 202 Q174 218 152 242" stroke="#d93b26" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Paper sleeve -->
+    <path d="M315 162 H407 C442 162 470 190 470 225 C470 260 442 288 407 288 H315 Z" fill="#fffaf2" stroke="#dfc9b0" stroke-width="3"/>
+    <path d="M350 210 H435 M350 236 H415" stroke="#c77b42" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>

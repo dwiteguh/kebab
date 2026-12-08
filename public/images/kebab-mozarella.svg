@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf0df"/>
+      <stop offset="100%" stop-color="#edd4ae"/>
+    </linearGradient>
+    <linearGradient id="tortilla" x1="140" y1="150" x2="460" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4d59f"/>
+      <stop offset="60%" stop-color="#d99f58"/>
+      <stop offset="100%" stop-color="#b57131"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="150" y1="170" x2="250" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="100%" stop-color="#f7c948"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#563b2b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="348" rx="195" ry="26" fill="#563b2b" opacity="0.1"/>
+  <g filter="url(#drop)">
+    <!-- Left half -->
+    <g transform="rotate(-14 230 230)">
+      <rect x="105" y="170" width="215" height="118" rx="59" fill="url(#tortilla)"/>
+      <path d="M145 178 L168 280 M195 174 L218 284 M245 176 L268 282" stroke="#7d4217" stroke-width="6" stroke-linecap="round" opacity="0.26"/>
+      <ellipse cx="295" cy="229" rx="22" ry="52" fill="#6b3015"/>
+      <path d="M275 186 C295 190, 305 215, 290 238 C302 252, 295 272, 278 274 Z" fill="#6ec054"/>
+    </g>
+    <!-- Right half -->
+    <g transform="rotate(14 380 230)">
+      <rect x="290" y="170" width="215" height="118" rx="59" fill="url(#tortilla)"/>
+      <path d="M355 176 L378 282 M405 174 L428 284 M455 178 L478 280" stroke="#7d4217" stroke-width="6" stroke-linecap="round" opacity="0.26"/>
+      <ellipse cx="315" cy="229" rx="22" ry="52" fill="#6b3015"/>
+    </g>
+    <!-- Gooey stretching mozzarella bridge -->
+    <path d="M278 192 C298 202, 315 202, 332 192 L338 258 C318 242, 300 242, 275 258 Z" fill="url(#cheese)"/>
+    <path d="M286 248 Q292 292 298 252 Q308 308 314 248 Q322 284 328 246" stroke="url(#cheese)" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <circle cx="308" cy="296" r="7" fill="#f7c948"/>
+    <!-- Herbs -->
+    <circle cx="295" cy="218" r="2.5" fill="#4f8f3d"/>
+    <circle cx="318" cy="228" r="2.5" fill="#4f8f3d"/>
+    <circle cx="305" cy="238" r="2" fill="#c77b42"/>
+  </g>
+</svg>
